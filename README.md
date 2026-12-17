@@ -1,5 +1,7 @@
 # Videojuegos en Java 🎮
 
+[![Compilación y pruebas de rutas](https://github.com/Crisandru1997/juegos-inteligencia/actions/workflows/java.yml/badge.svg?branch=main)](https://github.com/Crisandru1997/juegos-inteligencia/actions/workflows/java.yml)
+
 >Juegos realizados en el ramo de Inteligencia Artificial dictados por el Docente Clemente Manzano.
 
 ## Contenido

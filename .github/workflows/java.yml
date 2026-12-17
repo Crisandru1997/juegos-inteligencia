@@ -1,0 +1,21 @@
+name: Java 17
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961
+        with:
+          java-version: '17'
+          distribution: temurin
+      - run: |
+          for juego in Juego1 Juego2 Juego3; do
+            javac -encoding UTF-8 -d "build/$juego" "$juego"/src/*/*.java
+          done
+          java -Djava.awt.headless=true --class-path build/Juego3 tests/Rutas.java
